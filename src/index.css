@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  
+  --color-background: #0c0e17;
+  --color-surface: #0c0e17;
+  --color-on-background: #f0f0fd;
+  --color-on-surface: #f0f0fd;
+  --color-on-surface-variant: #aaaab7;
+  
+  --color-primary: #9ba8ff;
+  --color-primary-dim: #4963ff;
+  --color-primary-container: #8999ff;
+  --color-on-primary: #001c8e;
+  
+  --color-secondary: #a68cff;
+  --color-secondary-dim: #7e51ff;
+  --color-secondary-container: #591adc;
+  
+  --color-tertiary-fixed: #cafd00;
+  --color-on-tertiary-fixed: #3a4a00;
+  
+  --color-error: #ff6e84;
+  --color-surface-container: #171924;
+  --color-surface-container-low: #11131d;
+  --color-surface-container-high: #1c1f2b;
+  --color-surface-container-highest: #222532;
+  --color-outline-variant: #464752;
+}
+
+@utility glass-card {
+  background: rgba(34, 37, 50, 0.6);
+  backdrop-filter: blur(20px);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(70, 71, 82, 0.1);
+}
+
+@utility glass-card-overlay {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(73, 99, 255, 0.05), rgba(126, 81, 255, 0.05));
+  pointer-events: none;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+}
